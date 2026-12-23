@@ -1,47 +1,19 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111827">
-  <title>ME1085</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827"><title>ME1085</title>
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header><div class="brand">ME1085</div><span class="tag">دستیار شخصی</span></header>
-  <main>
-    <section class="welcome">
-      <p class="eyebrow">نسخه آزمایشی ۰.۱</p>
-      <h1>سلام! من ME1085 هستم.</h1>
-      <p>فعلاً می‌توانی کارها و یادداشت‌هایت را روی همین گوشی ذخیره کنی.</p>
-    </section>
-    <nav>
-      <button class="tab active" data-tab="tasks">کارها</button>
-      <button class="tab" data-tab="notes">یادداشت‌ها</button>
-      <button class="tab" data-tab="chat">گفت‌وگو</button>
-    </nav>
-    <section id="tasks" class="panel active">
-      <h2>مدیریت کارها</h2>
-      <form id="task-form"><input id="task-input" placeholder="یک کار جدید بنویس..." required><button>افزودن</button></form>
-      <ul id="task-list"></ul>
-    </section>
-    <section id="notes" class="panel">
-      <h2>یادداشت‌ها</h2>
-      <textarea id="note-input" placeholder="یادداشتت را اینجا بنویس..."></textarea>
-      <button id="save-note">ذخیره یادداشت</button>
-      <p id="note-status" class="muted"></p>
-    </section>
-    <section id="chat" class="panel">
-      <h2>گفت‌وگو با ME1085</h2>
-      <div id="chat-log" class="chat-log"><p class="bot">سلام! این نسخه هنوز به هوش مصنوعی متصل نیست. در مرحله بعد اتصال امن به مدل هوش مصنوعی را اضافه می‌کنیم.</p></div>
-      <form id="chat-form"><input id="chat-input" placeholder="پیامت را بنویس..." required><button>ارسال</button></form>
-    </section>
-    <p class="footnote">اطلاعات این نسخه آزمایشی در حافظه مرورگر همین دستگاه ذخیره می‌شود؛ با پاک‌کردن داده‌های مرورگر ممکن است حذف شود.</p>
-  </main>
-  <script src="app.js"></script>
-  <script>
-    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-  </script>
-</body>
-</html>
+<header><div class="brand">ME1085</div><span class="tag">دستیار شخصی · نسخه آزمایشی ۰.۲</span></header>
+<main>
+<section class="welcome"><p class="eyebrow">نسخه آزمایشی ۰.۲</p><h1>سلام! من ME1085 هستم.</h1><p>می‌توانم فعلاً کارها و یادداشت‌هایت را مدیریت کنم و به چند فرمان ساده پاسخ بدهم.</p></section>
+<nav><button class="tab active" data-tab="tasks">کارها</button><button class="tab" data-tab="notes">یادداشت‌ها</button><button class="tab" data-tab="chat">گفت‌وگو</button></nav>
+<section id="tasks" class="panel active"><h2>مدیریت کارها</h2><form id="task-form"><input id="task-input" placeholder="یک کار جدید بنویس..." required><button>افزودن</button></form><ul id="task-list"></ul></section>
+<section id="notes" class="panel"><h2>یادداشت‌ها</h2><textarea id="note-input" placeholder="یادداشتت را اینجا بنویس..."></textarea><button id="save-note">ذخیره یادداشت</button><p id="note-status" class="muted"></p></section>
+<section id="chat" class="panel"><h2>گفت‌وگو با ME1085</h2><p class="muted">نمونه فرمان‌ها: «سلام»، «چه کارهایی دارم؟»، «یک کار جدید: مطالعه پایتون»</p><div id="chat-log" class="chat-log"><p class="bot">سلام! من نسخه آزمایشی ME1085 هستم. چه کاری برایت انجام بدهم؟</p></div><form id="chat-form"><input id="chat-input" placeholder="پیامت را بنویس..." required><button>ارسال</button></form></section>
+<p class="footnote">نسخه آزمایشی بدون اتصال به سرویس هوش مصنوعی است. اطلاعات در حافظه مرورگر همین دستگاه ذخیره می‌شود.</p>
+</main><script src="app.js"></script>
+<script>if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script>
+</body></html>
